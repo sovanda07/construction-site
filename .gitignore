@@ -1,0 +1,24 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Big files that stay on your computer
+datasets/
+runs/
+*.zip
+*.ndjson
+
+# Pretrained weights downloaded by Ultralytics (e.g. yolo26n.pt) — re-downloaded automatically
+/*.pt
+
+# Keep our own trained models in weights/
+!weights/*.pt
+
+# Source and output videos (too big for GitHub)
+*.mp4
+*.mov

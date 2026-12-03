@@ -1,0 +1,16 @@
+mAP50: 0.761
+mAP50-95: 0.548
+
+class        AP50  AP50-95
+helmet      0.855    0.659
+gloves      0.817    0.617
+vest        0.888    0.702
+boots       0.775    0.575
+goggles     0.950    0.636
+Person      0.939    0.781
+no_helmet   0.668    0.408
+no_goggle   0.297    0.089
+no_gloves   0.653    0.407
+no_boots    0.742    0.591
+forklift    0.842    0.643
+no_vest     0.703    0.467

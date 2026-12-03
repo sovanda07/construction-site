@@ -1,0 +1,18 @@
+# Construction-PPE dataset (Ultralytics). Downloaded by ppe.ipynb into ./datasets
+path: datasets/construction-ppe
+train: images/train   # 800 images
+val: images/val       # 200 images
+
+names:
+  0: helmet
+  1: gloves
+  2: vest
+  3: boots
+  4: goggles
+  5: Person
+  6: no_helmet
+  7: no_goggle
+  8: no_gloves
+  9: no_boots
+  10: forklift
+  11: no_vest
